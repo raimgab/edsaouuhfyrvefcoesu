@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой сайт</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .header {
+            background-color: darkblue;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .block {
+            background: white;
+            margin: 20px;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .btn {
+            background: green;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 10px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Мой мем сайт</h1>
+        <p>Простой сайт для задания по информатике</p>
+    </div>
+
+    <div class="block">
+        <h2>О сайте</h2>
+        <p>Я сделал этот сайт сам. Тут просто пример лендинг страницы.</p>
+    </div>
+
+    <div class="block">
+        <h2>Мем</h2>
+        <img src="https://i.imgflip.com/30b1gx.jpg" width="250">
+        <p>Когда сделал дз 😎</p>
+        <button class="btn" onclick="clickMe()">Нажми</button>
+    </div>
+
+    <div class="block">
+        <h2>Контакты</h2>
+        <p>Инст: @myname</p>
+    </div>
+
+    <div class="footer">
+        <p>2026 мой сайт</p>
+    </div>
+
+    <script>
+        function clickMe() {
+            alert("Кнопка работает");
+        }
+    </script>
+
+</body>
+</html>
